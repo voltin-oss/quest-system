@@ -1,0 +1,6 @@
+1. Скачай QuestSystem.rbxm
+2. Открой Roblox Studio
+3. Перетащи файл в окно Explorer
+4. Запусти игру
+
+Полная версия: https://boosty.to/voltin_games
